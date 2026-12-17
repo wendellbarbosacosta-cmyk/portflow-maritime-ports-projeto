@@ -1,0 +1,23 @@
+# Ambientes virtuais e caches Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDEs e Sistema Operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Arquivos temporários (preservar dataset calibrado e gráficos finais do README)
+*.parquet
+*.feather
+tmp/
+temp/
