@@ -119,10 +119,9 @@ python pipeline_port_maritime_analytics.py
 
 ## Autor
 
-**Wendell Barbosa**  
-Senior Data Analyst & Analytics Engineer  
+**Wendell Barbosa Costa**  
+Data Analyst  
 GitHub: [@wendellbarbosacosta-cmyk](https://github.com/wendellbarbosacosta-cmyk)
-
 ---
 
 ## Auditoria e Certificação Técnica (17/12/2026)
